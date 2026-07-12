@@ -1,0 +1,25 @@
+{
+  "projectName": "re-word",
+  "mode": "file-router",
+  "typescript": true,
+  "packageManager": "npm",
+  "includeExamples": false,
+  "tailwind": true,
+  "addOnOptions": {},
+  "envVarValues": {
+    "VITE_CLERK_PUBLISHABLE_KEY": "pk_test_c21pbGluZy1jcmF3ZGFkLTgxLmNsZXJrLmFjY291bnRzLmRldiQ"
+  },
+  "git": false,
+  "install": true,
+  "routerOnly": false,
+  "version": 1,
+  "framework": "react",
+  "chosenAddOns": [
+    "eslint",
+    "clerk",
+    "form",
+    "shadcn",
+    "store",
+    "tanstack-query"
+  ]
+}
